@@ -50,19 +50,33 @@
 ## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="35" title="GitHub Stats"><b> GitHub Stats </b>
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" style="padding: 10px;">
-      <img title="GitHub Stats" src="https://github-readme-stats-eosin-eight-55.vercel.app/api/?username=zax4r0&theme=highcontrast&count_private=true&include_all_commits=true&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&border_color=2e4058&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="zax4r0's GitHub stats">
-    </td>
-    <td align="center" style="padding: 10px;">
-      <img title="Top Languages" src="https://github-readme-stats-eosin-eight-55.vercel.app/api/top-langs/?username=zax4r0&layout=donut&theme=highcontrast&langs_private=true&include_all_commits=true&hide=css,scss,php,handlebars&size_weight=1.3&count_weight=0.5&langs_count=10&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="Top Langs">
-    </td>
-  </tr>
-</table>
+  <table>
+    <tr>
+      <td align="center" style="padding: 15px;">
+        <img title="GitHub Stats" src="https://github-readme-stats-eosin-eight-55.vercel.app/api/?username=zax4r0&theme=highcontrast&count_private=true&include_all_commits=true&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&rank_icon=percentile&border_color=2e4058&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="zax4r0's GitHub stats">
+      </td>
+      <td align="center" style="padding: 15px;">
+        <img title="Top Languages" src="https://github-readme-stats-eosin-eight-55.vercel.app/api/top-langs/?username=zax4r0&layout=donut&theme=highcontrast&langs_private=true&include_all_commits=true&hide=css,scss,php,handlebars&size_weight=1.3&count_weight=0.5&langs_count=10&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515" alt="Top Langs">
+      </td>
+    </tr>
+  </table>
 
-[![GitHub Streak](https://github-readme-streak-stats-five-wheat.vercel.app?user=zax4r0&theme=dark&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
+  <br>
+
+  <table>
+    <tr>
+      <td align="center" style="padding: 15px;">
+        <a href="https://git.io/streak-stats">
+          <img title="GitHub Streak" src="https://github-readme-streak-stats-five-wheat.vercel.app?user=zax4r0&theme=dark&exclude_days=Sun%2CSat" alt="GitHub Streak">
+        </a>
+      </td>
+      <td align="center" style="padding: 15px;">
+        <img title="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=zax4r0&theme=discord&no-frame=false&no-bg=true&margin-w=6" alt="GitHub Trophies">
+      </td>
+    </tr>
+  </table>
 </div>
+
 
 ## <img src="https://media.giphy.com/media/ZkoseoSVGIBmXTnWq8/giphy.gif" width="80" title="Let's Connect"><b>Let's Connect!</b>
 
