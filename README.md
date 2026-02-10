@@ -70,9 +70,6 @@
           <img title="GitHub Streak" src="https://github-readme-streak-stats-five-wheat.vercel.app?user=zax4r0&theme=dark&exclude_days=Sun%2CSat" alt="GitHub Streak">
         </a>
       </td>
-      <td align="center" style="padding: 15px;">
-        <img title="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=zax4r0&theme=discord&no-frame=false&no-bg=true&margin-w=6" alt="GitHub Trophies">
-      </td>
     </tr>
   </table>
 </div>
